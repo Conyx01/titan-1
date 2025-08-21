@@ -1,0 +1,122 @@
+{
+  "version": "5",
+  "dialect": "pg",
+  "id": "0005_reporting_views",
+  "prevId": "0004_member_management",
+  "tables": {
+    "member_demographics": {
+      "name": "member_demographics",
+      "schema": "",
+      "columns": {
+        "age_group": {
+          "name": "age_group",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "gender": {
+          "name": "gender",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "total_members": {
+          "name": "total_members",
+          "type": "bigint",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "active_members": {
+          "name": "active_members",
+          "type": "bigint",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "visitors": {
+          "name": "visitors",
+          "type": "bigint",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "inactive_members": {
+          "name": "inactive_members",
+          "type": "bigint",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "baptized_members": {
+          "name": "baptized_members",
+          "type": "bigint",
+          "primaryKey": false,
+          "notNull": false
+        }
+      }
+    },
+    "attendance_trends": {
+      "name": "attendance_trends",
+      "schema": "",
+      "columns": {
+        "date": {
+          "name": "date",
+          "type": "date",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "week_number": {
+          "name": "week_number",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "month": {
+          "name": "month",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "year": {
+          "name": "year",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "service_type": {
+          "name": "service_type",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "total_count": {
+          "name": "total_count",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "men_count": {
+          "name": "men_count",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "women_count": {
+          "name": "women_count",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "youth_count": {
+          "name": "youth_count",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "children_count": {
+          "name": "children_count",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": false
+        }
+      }
+    }
+  }
+} 
